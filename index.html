@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Redirecionando...</title>
+  <script>
+    const links = {
+      "padrao": "https://script.google.com/macros/s/https://script.google.com/macros/s/AKfycbz0qOpK2F_nlutRkHH-4zZkpEWiQR9V-Y8lYRYwr02770gUi1vORrpxFqOx84yDiBM9-A/exec"
+    };
+
+    const params = new URLSearchParams(window.location.search);
+    const destino = params.get("to");
+
+    if (destino && links[destino]) {
+      window.location.replace(links[destino]);
+    } else {
+      window.location.replace(links["padrao"]);
+    }
+  </script>
+</head>
+<body>
+  <p>Acessando o sistema, aguarde...</p>
+</body>
+</html>
